@@ -1,0 +1,21 @@
+
+# Java
+*.class
+target/
+out/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated experiment results
+results/*.csv
+results/graphs/
+
+# Local extension files
+.runtime/
+.github/modernize/
+
+# Operating System
+.DS_Store
+Thumbs.db
