@@ -251,6 +251,8 @@ Empat grafik berikut digunakan untuk memperlihatkan perbandingan performa algori
 
 ### 8.1 Perbandingan Waktu Eksekusi Sorting
 
+![Grafik Waktu Sorting](https://raw.githubusercontent.com/NocturnalJaya/tugas-besar-sorting-searching/main/graphs/01-waktu-sorting.png)
+
 Grafik ini memperlihatkan perbandingan waktu eksekusi Bubble Sort dan Insertion Sort pada kondisi data Random.
 
 
