@@ -338,7 +338,7 @@ Kompleksitas algoritma digunakan untuk mengetahui kebutuhan waktu dan ruang berd
 
 | Algoritma            | Best Case | Average Case     | Worst Case | Space Complexity |
 | -------------------- | --------- | ---------------- | ---------- | ---------------- |
-| Bubble Sort\*        | O(n)      | O(n²)            | O(n²)      | O(1)             |
+| Bubble Sort\        | O(n)      | O(n²)            | O(n²)      | O(1)             |
 | Insertion Sort       | O(n)      | O(n²)            | O(n²)      | O(1)             |
 | Linear Search        | O(1)      | O(n)             | O(n)       | O(1)             |
 | Interpolation Search | O(1)      | O(log log n)\*\* | O(n)       | O(1)             |
