@@ -247,10 +247,6 @@ Pengujian Searching dilakukan menggunakan Linear Search dan Interpolation Search
 
 ## 📈 8. VISUALISASI HASIL EKSPERIMEN
 
-Empat grafik berikut digunakan untuk memperlihatkan perbandingan performa algoritma berdasarkan ukuran data 100, 1.000, 5.000, dan 10.000 elemen.
-
-## 📈 8. VISUALISASI HASIL EKSPERIMEN
-
 Empat grafik berikut digunakan untuk memperlihatkan perbandingan performa algoritma Sorting dan Searching berdasarkan ukuran data 100, 1.000, 5.000, dan 10.000 elemen.
 
 ### 8.1 Perbandingan Waktu Eksekusi Sorting
