@@ -249,30 +249,33 @@ Pengujian Searching dilakukan menggunakan Linear Search dan Interpolation Search
 
 Empat grafik berikut digunakan untuk memperlihatkan perbandingan performa algoritma berdasarkan ukuran data 100, 1.000, 5.000, dan 10.000 elemen.
 
+## 📈 8. VISUALISASI HASIL EKSPERIMEN
+
+Empat grafik berikut digunakan untuk memperlihatkan perbandingan performa algoritma Sorting dan Searching berdasarkan ukuran data 100, 1.000, 5.000, dan 10.000 elemen.
+
 ### 8.1 Perbandingan Waktu Eksekusi Sorting
 
-![Grafik Waktu Sorting](https://raw.githubusercontent.com/NocturnalJaya/tugas-besar-sorting-searching/main/graphs/01-waktu-sorting.png)
+Grafik perbandingan waktu eksekusi Bubble Sort dan Insertion Sort pada kondisi data Random.
 
-Grafik ini memperlihatkan perbandingan waktu eksekusi Bubble Sort dan Insertion Sort pada kondisi data Random.
-
-
+![Grafik Waktu Sorting](./graphs/01-waktu-sorting-random.png)
 
 ### 8.2 Perbandingan Jumlah Perbandingan Sorting
 
-Grafik ini menunjukkan jumlah perbandingan yang dilakukan Bubble Sort dan Insertion Sort selama proses pengurutan.
+Grafik jumlah perbandingan Bubble Sort dan Insertion Sort pada kondisi data Random.
 
-
+![Grafik Perbandingan Sorting](./graphs/02-perbandingan-sorting-random.png)
 
 ### 8.3 Perbandingan Waktu Eksekusi Searching
 
-Grafik ini menunjukkan perbandingan waktu eksekusi Linear Search dan Interpolation Search dengan target berada di posisi Tengah.
+Grafik perbandingan waktu eksekusi Linear Search dan Interpolation Search dengan target Tengah.
 
-
+![Grafik Waktu Searching](./graphs/03-waktu-searching-target-tengah.png)
 
 ### 8.4 Perbandingan Jumlah Perbandingan Searching
 
-Grafik ini memperlihatkan perbedaan jumlah pemeriksaan elemen antara Linear Search dan Interpolation Search pada target Tengah.
+Grafik jumlah perbandingan Linear Search dan Interpolation Search dengan target Tengah.
 
+![Grafik Perbandingan Searching](./graphs/04-perbandingan-searching-target-tengah.png)
 
 
 ## 📈 9. ANALISIS HASIL EKSPERIMEN
