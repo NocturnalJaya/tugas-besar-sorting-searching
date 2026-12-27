@@ -2,12 +2,6 @@
 
 ## Studi Kasus: Sistem Pengelolaan Antrean Pasien
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" alt="Java">
-  <img src="https://img.shields.io/badge/Algorithm-Sorting%20%26%20Searching-blue?style=for-the-badge" alt="Sorting and Searching">
-  <img src="https://img.shields.io/badge/Data-10.000%20Elements-green?style=for-the-badge" alt="10.000 Elements">
-</p>
-
 ## 📌 1. DESKRIPSI PROJECT
 
 Project ini merupakan Tugas Besar mata kuliah **Algoritma dan Pemrograman** yang bertujuan untuk mengimplementasikan serta menganalisis perbandingan kinerja algoritma Sorting dan Searching menggunakan bahasa pemrograman Java.
@@ -436,7 +430,7 @@ Dengan adanya implementasi dan analisis perbandingan ini, mahasiswa dapat memaha
 
 ## 👥 15. ANGGOTA KELOMPOK
 
-**Kelompok [Nomor Kelompok]**
+**Kelompok 3**
 
 | No. | Nama Anggota           | NIM             |
 | --- | ---------------------- | --------------- |
@@ -462,11 +456,3 @@ Video demonstrasi program akan menampilkan:
 5. Hasil pengukuran dan perbandingan kinerja algoritma.
 
 **Link Video Demonstrasi:** [Tambahkan link video di sini]
-
----
-
-\<p align="center">
-&#x20; \<b>TUGAS BESAR ALGORITMA DAN PEMROGRAMAN\</b>\<br>
-&#x20; Implementasi dan Analisis Perbandingan Algoritma Sorting dan Searching\<br>\<br>
-&#x20; Universitas Muhammadiyah Malang
-\</p>
